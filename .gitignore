@@ -1,1 +1,21 @@
 databases/
+# Компилированные файлы
+*.gch
+*.o
+*.exe
+*.out
+*.app
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи и кэши
+*.log
+*.cache
