@@ -1,0 +1,17 @@
+{
+  "doc_7_1764559102": {
+    "_id": "doc_7_1764559102",
+    "email": "alice@gmail.com",
+    "type": "personal"
+  },
+  "doc_8_1764559102": {
+    "_id": "doc_8_1764559102",
+    "email": "bob@company.org",
+    "type": "work"
+  },
+  "doc_9_1764559102": {
+    "_id": "doc_9_1764559102",
+    "email": "charlie@gmail.com",
+    "type": "personal"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "doc_10_1764559102": {
+    "_id": "doc_10_1764559102",
+    "country": "UK",
+    "name": "London",
+    "population": 9000000
+  },
+  "doc_11_1764559102": {
+    "_id": "doc_11_1764559102",
+    "country": "France",
+    "name": "Paris",
+    "population": 7000000
+  },
+  "doc_12_1764559102": {
+    "_id": "doc_12_1764559102",
+    "country": "Germany",
+    "name": "Berlin",
+    "population": 6000000
+  },
+  "doc_13_1764559102": {
+    "_id": "doc_13_1764559102",
+    "country": "Spain",
+    "name": "Madrid",
+    "population": 5000000
+  }
+}

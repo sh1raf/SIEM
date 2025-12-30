@@ -1,0 +1,6 @@
+agent_id: "siem-agent-01"
+db_host: 127.0.0.1
+db_port: 8080
+db_name: security_db
+send_interval: 20
+batch_size: 100

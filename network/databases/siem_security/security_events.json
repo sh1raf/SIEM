@@ -1,0 +1,65 @@
+{
+  "doc_1766398148": {
+    "_id": "doc_1766398148",
+    "agent_id": "siem-agent-01",
+    "events": [
+      {
+        "event_type": "system_event",
+        "hostname": "Bubuntu",
+        "raw_log": "2025-12-22T10:08:41.454474+00:00 Bubuntu NetworkManager[933]: <info>  [1766398121.4540] policy: auto-activating connection 'netplan-vlan111' (234fd2fe-690a-336c-9f01-4d43a1051b01)",
+        "severity": "info",
+        "source": "syslog",
+        "timestamp": "2025-12-22T10:08:41"
+      }
+    ],
+    "timestamp": "2025-12-22T10:09:08"
+  },
+  "doc_1766398178": {
+    "_id": "doc_1766398178",
+    "agent_id": "siem-agent-01",
+    "events": [
+      {
+        "hostname": "Bubuntu",
+        "raw_log": "type=AVC msg=audit(1766398152.185:2233): apparmor=\"DENIED\" operation=\"open\" class=\"file\" profile=\"snap.firefox.firefox\" name=\"/proc/pressure/memory\" pid=3000 comm=\"MemoryPoller\" requested_mask=\"r\" denied_mask=\"r\" fsuid=1000 ouid=0\u001dFSUID=\"vboxuser\" OUID=\"root\"",
+        "source": "auditd",
+        "timestamp": "2025-12-22T10:09:12"
+      },
+      {
+        "hostname": "Bubuntu",
+        "raw_log": "type=SYSCALL msg=audit(1766398152.185:2233): arch=c000003e syscall=257 success=no exit=-13 a0=ffffff9c a1=7b5294a4a56a a2=0 a3=0 items=0 ppid=2149 pid=3000 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"MemoryPoller\" exe=\"/snap/firefox/7559/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=(null)\u001dARCH=x86_64 SYSCALL=openat AUID=\"vboxuser\" UID=\"vboxuser\" GID=\"vboxuser\" EUID=\"vboxuser\" SUID=\"vboxuser\" FSUID=\"vboxuser\" EGID=\"vboxuser\" SGID=\"vboxuser\" FSGID=\"vboxuser\"",
+        "source": "auditd",
+        "timestamp": "2025-12-22T10:09:12"
+      },
+      {
+        "hostname": "Bubuntu",
+        "raw_log": "type=PROCTITLE msg=audit(1766398152.185:2233): proctitle=\"/snap/firefox/7559/usr/lib/firefox/firefox\"",
+        "source": "auditd",
+        "timestamp": "2025-12-22T10:09:12"
+      }
+    ],
+    "timestamp": "2025-12-22T10:09:38"
+  },
+  "doc_1766398508": {
+    "_id": "doc_1766398508",
+    "agent_id": "siem-agent-01",
+    "events": [
+      {
+        "event_type": "system_event",
+        "hostname": "Bubuntu",
+        "raw_log": "2025-12-22T10:15:01.532617+00:00 Bubuntu CRON[18476]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)",
+        "severity": "info",
+        "source": "auth",
+        "timestamp": "2025-12-22T10:15:01"
+      },
+      {
+        "event_type": "system_event",
+        "hostname": "Bubuntu",
+        "raw_log": "2025-12-22T10:15:01.540475+00:00 Bubuntu CRON[18476]: pam_unix(cron:session): session closed for user root",
+        "severity": "info",
+        "source": "auth",
+        "timestamp": "2025-12-22T10:15:01"
+      }
+    ],
+    "timestamp": "2025-12-22T10:15:08"
+  }
+}

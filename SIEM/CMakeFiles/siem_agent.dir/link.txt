@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/siem_agent.dir/main.cpp.o -o siem_agent  -lpthread 

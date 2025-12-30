@@ -1,0 +1,7 @@
+/home/vboxuser/coding/third-semestr/practice1/SIEM/build/CMakeFiles/siem_agent.dir
+/home/vboxuser/coding/third-semestr/practice1/SIEM/build/CMakeFiles/edit_cache.dir
+/home/vboxuser/coding/third-semestr/practice1/SIEM/build/CMakeFiles/rebuild_cache.dir
+/home/vboxuser/coding/third-semestr/practice1/SIEM/build/CMakeFiles/list_install_components.dir
+/home/vboxuser/coding/third-semestr/practice1/SIEM/build/CMakeFiles/install.dir
+/home/vboxuser/coding/third-semestr/practice1/SIEM/build/CMakeFiles/install/local.dir
+/home/vboxuser/coding/third-semestr/practice1/SIEM/build/CMakeFiles/install/strip.dir
