@@ -3,6 +3,11 @@
 #include <string>
 #include <memory>
 #include <nlohmann/json.hpp>
+#include <ctime>
+#include <chrono>
+#include <random>
+#include <sstream>
+#include <iomanip>
 
 using namespace std;
 using json = nlohmann::json;
@@ -11,11 +16,31 @@ class SecurityEvent
 {
 private:
     json data;
+    string id;
+    
+    string generateEventId()
+    {
+        // Generate unique event ID using timestamp + random component
+        auto now = chrono::system_clock::now();
+        auto timestamp = chrono::duration_cast<chrono::microseconds>(now.time_since_epoch()).count();
+        
+        // Add random component for uniqueness
+        random_device rd;
+        mt19937 gen(rd());
+        uniform_int_distribution<> dis(1000, 9999);
+        int randomPart = dis(gen);
+        
+        stringstream ss;
+        ss << "event_" << timestamp << "_" << randomPart;
+        return ss.str();
+    }
     
 public:
     SecurityEvent()
     {
+        id = generateEventId();
         data = {
+            {"_id", id},
             {"timestamp", ""},
             {"hostname", ""},
             {"source", ""},
@@ -152,6 +177,11 @@ public:
         return data.value("extended_info", json::object());
     }
     
+    string getId() const
+    {
+        return id;
+    }
+    
     void setField(const string& key, const string& value)
     {
         data[key] = value;
@@ -186,7 +216,9 @@ public:
     void clear()
     {
         data.clear();
+        id = generateEventId();
         data = {
+            {"_id", id},
             {"timestamp", ""},
             {"hostname", ""},
             {"source", ""},

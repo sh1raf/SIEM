@@ -187,21 +187,8 @@ public:
         json eventsArray = json::array();
         for (const auto& event : batch)
         {
-            json eventJson;
-            
-            // Извлекаем данные из SecurityEvent
-            eventJson["timestamp"] = event.getTimestamp();
-            eventJson["hostname"] = event.getHostname();
-            eventJson["source"] = event.getSource();
-            eventJson["event_type"] = event.getEventType();
-            eventJson["severity"] = event.getSeverity();
-            eventJson["user"] = event.getUser();
-            eventJson["process"] = event.getProcess();
-            eventJson["command"] = event.getCommand();
-            eventJson["raw_log"] = event.getRawLog();
-            eventJson["extended_info"] = event.getExtendedInfo();
-            
-            eventsArray.push_back(eventJson);
+            // Используем toJson() для получения полного JSON с ID события
+            eventsArray.push_back(event.toJson());
         }
         
         // Создаем финальный JSON для отправки
